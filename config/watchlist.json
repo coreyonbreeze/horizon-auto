@@ -1,0 +1,22 @@
+{
+  "tokens": [
+    {
+      "symbol": "EXAMPLE",
+      "mint": "So11111111111111111111111111111111111111112",
+      "strategy": "swing",
+      "targets": {
+        "entry": 100.0,
+        "tp1": 120.0,
+        "tp2": 150.0,
+        "stop": 85.0
+      },
+      "notes": "Example token - replace with actual tokens to trade"
+    }
+  ],
+  "settings": {
+    "defaultStrategy": "swing",
+    "defaultStopPercent": 15,
+    "defaultTp1Percent": 50,
+    "defaultTp2Percent": 100
+  }
+}

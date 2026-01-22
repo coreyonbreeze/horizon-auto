@@ -1,0 +1,30 @@
+{
+  "name": "horizon-auto",
+  "version": "0.1.0",
+  "description": "Autonomous Solana trading agent with Claude Code integration",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "./scripts/start.sh",
+    "dev": "bun run --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/",
+    "monitor": "bun run src/monitors/JupiterMonitor.ts",
+    "analyze": "./scripts/analyze-token.sh"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0",
+    "bs58": "^5.0.0",
+    "eventemitter3": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.0",
+    "typescript": "^5.4.0",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
